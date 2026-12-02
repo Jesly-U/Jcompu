@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+    <title>JCompu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js">
+    </script>
+
+  </head>
+  <body>
+
+    <header>
+      <img src="imagenes/JCompu.jpg" alt="JCompulogo" width="150">
+      <h1>JCOMPU</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html" style="color: white;">Home</a></li>
+          <li><a href="servicios.html" style="color: white;">Servicios</a></li>
+          <li><a href="#contacto" style="color: white;">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="productos">
+        <h2>Nuestros productos</h2>
+
+        <div class="contenedor-productos">
+
+          <article class="producto">
+            <model-viewer 
+              src="modelos/computer.glb" alt="Computadora 3D"
+              camera-controls
+              auto-rotate
+              shadow-intensity="1">
+            </model-viewer>
+            <h3>Computadora</h3>
+          </article>
+
+          <article class="producto">
+            <model-viewer
+               src="modelos/laptop_and_mouse.glb" alt="Laptop con mouse 3D"
+                  camera-controls
+                  auto-rotate
+                  shadow-intensity="1"> 
+            </model-viewer>
+            <h3>Laptop Gamer</h3>
+          </article>
+
+          <article class="producto">
+            <model-viewer
+              src="modelos/gaming_laptop.glb"
+              alt="Laptop gamer 3D"
+              camera-controls
+              auto-rotate
+              shadow-intensity="1">
+            </model-viewer>
+            <h3>Laptop </h3>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacto">
+      <p>Para más información contáctenos mediante</p>
+      
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="iconos/facebook.jpg" alt="Facebook" width="50">
+      </a> Facebook  
+      
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="iconos/instagram.jpg" alt="Instagram" width="50">
+      </a> Instagram  
+
+      <a href="https://www.tiktok.com" target="_blank">
+        <img src="iconos/tiktok.jpg" alt="TikTok" width="50">
+      </a> TikTok 
+
+    </footer>
+    
+  </body>
+</html>
